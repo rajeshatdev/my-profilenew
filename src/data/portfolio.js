@@ -1,7 +1,7 @@
 // Centralized portfolio data for Rajesh S.
 // Update SITE_URL with your actual production domain after deployment (e.g. "https://rajeshs.dev").
 // Leave as "" to use window.location.origin dynamically in the browser.
-export const SITE_URL = "";
+export const SITE_URL = "https://rajeshatdev.vercel.app";
 
 export const PERSONAL_INFO = {
   brandName: "RAJESH.S",
