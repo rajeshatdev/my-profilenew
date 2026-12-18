@@ -11,7 +11,7 @@ import { useSEO } from '../utils/seo';
 
 export default function HomePage() {
   useSEO({
-    title: 'Rajesh S | AI/ML Engineer | Official Portfolio',
+    title: 'Rajesh S | AI/ML Engineer & AI Developer',
     description:
       'Rajesh S is an AI/ML Engineer, AI-powered full-stack developer and B.E. Electronics and Communication Engineering student at IFET College of Engineering.',
     path: '/',

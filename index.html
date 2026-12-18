@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Rajesh S | AI/ML Engineer | Official Portfolio</title>
+    <title>Rajesh S | AI/ML Engineer &amp; AI Developer</title>
     <meta
       name="description"
       content="Rajesh S is an AI/ML Engineer, AI-powered full-stack developer and B.E. Electronics and Communication Engineering student at IFET College of Engineering."
@@ -52,38 +52,56 @@
       rel="stylesheet"
     />
 
-    <!-- WebSite Structured Data (Google Search Site Name) -->
+    <!-- Unified Schema.org @graph: WebSite + ProfilePage + Person -->
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "name": "Rajesh S Developer",
-        "alternateName": "Rajesh S",
-        "url": "https://rajeshatdev.vercel.app"
-      }
-    </script>
-
-    <!-- Person Structured Data -->
-    <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@type": "Person",
-        "name": "Rajesh S",
-        "url": "https://rajeshatdev.vercel.app",
-        "image": "https://rajeshatdev.vercel.app/images/rajesh-s-profile.jpg",
-        "jobTitle": "AI/ML Engineer",
-        "description": "AI/ML Engineer and AI-powered developer.",
-        "alumniOf": {
-          "@type": "EducationalOrganization",
-          "name": "IFET College of Engineering"
-        },
-        "worksFor": {
-          "@type": "Organization",
-          "name": "Airkrit India"
-        },
-        "sameAs": [
-          "https://www.linkedin.com/in/rajeshatdev/",
-          "https://github.com/rajeshs-dev"
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://rajeshatdev.vercel.app/#website",
+            "name": "Rajesh S Developer",
+            "alternateName": "Rajesh S",
+            "url": "https://rajeshatdev.vercel.app"
+          },
+          {
+            "@type": "ProfilePage",
+            "@id": "https://rajeshatdev.vercel.app/#profilepage",
+            "url": "https://rajeshatdev.vercel.app",
+            "name": "Rajesh S | AI/ML Engineer & AI Developer",
+            "isPartOf": {
+              "@id": "https://rajeshatdev.vercel.app/#website"
+            },
+            "mainEntity": {
+              "@id": "https://rajeshatdev.vercel.app/#person"
+            }
+          },
+          {
+            "@type": "Person",
+            "@id": "https://rajeshatdev.vercel.app/#person",
+            "name": "Rajesh S",
+            "alternateName": "Rajesh S",
+            "url": "https://rajeshatdev.vercel.app",
+            "image": "https://rajeshatdev.vercel.app/images/rajesh-s-profile.jpg",
+            "jobTitle": "AI/ML Engineer",
+            "description": "AI/ML Engineer, AI-powered developer and student.",
+            "affiliation": {
+              "@type": "CollegeOrUniversity",
+              "name": "IFET College of Engineering"
+            },
+            "alumniOf": {
+              "@type": "CollegeOrUniversity",
+              "name": "IFET College of Engineering"
+            },
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Airkrit India"
+            },
+            "sameAs": [
+              "https://www.linkedin.com/in/rajeshatdev/",
+              "https://github.com/rajeshs-dev"
+            ]
+          }
         ]
       }
     </script>
