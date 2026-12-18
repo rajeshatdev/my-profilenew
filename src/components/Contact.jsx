@@ -3,7 +3,7 @@ import { Send, CheckCircle2, AlertCircle, Mail } from 'lucide-react';
 import { GithubIcon, LinkedinIcon } from './SocialIcons';
 import { PERSONAL_INFO } from '../data/portfolio';
 
-const CONTACT_ENDPOINT = import.meta.env.VITE_CONTACT_ENDPOINT || '';
+const CONTACT_ENDPOINT = import.meta.env.VITE_CONTACT_ENDPOINT || '/api/contact';
 
 export default function Contact() {
   const [form, setForm] = useState({
