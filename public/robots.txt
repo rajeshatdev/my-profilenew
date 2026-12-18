@@ -1,4 +1,21 @@
+# Allow all standard search crawlers
 User-agent: *
+Allow: /
+
+# Google Search
+User-agent: Googlebot
+Allow: /
+
+# Google Gemini / AI grounding
+User-agent: Google-Extended
+Allow: /
+
+# Microsoft Bing & Copilot
+User-agent: Bingbot
+Allow: /
+
+# OpenAI ChatGPT Search discovery
+User-agent: OAI-SearchBot
 Allow: /
 
 Sitemap: https://rajeshatdev.vercel.app/sitemap.xml

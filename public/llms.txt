@@ -1,0 +1,20 @@
+# Rajesh S Developer — Official Portfolio
+
+> Rajesh S is an AI/ML Engineer and AI-powered developer pursuing B.E. Electronics and Communication Engineering at IFET College of Engineering (Expected Graduation: 2029) and working as an AI/ML Intern at Airkrit India.
+
+## Primary Pages
+- Homepage: https://rajeshatdev.vercel.app/
+- About / Profile: https://rajeshatdev.vercel.app/about-rajesh-s
+- AI-Readable Profile: https://rajeshatdev.vercel.app/ai-profile
+
+## Projects
+- IFET Indent Management System: https://rajeshatdev.vercel.app/projects/ifet-indent-management-system
+- TalentIQ AI: https://rajeshatdev.vercel.app/projects/talentiq-ai
+- AI-Powered Browser Automation: https://rajeshatdev.vercel.app/projects/ai-browser-automation
+- Jello AI Tools: https://rajeshatdev.vercel.app/projects/jello-ai-tools
+- IFET Maintenance Management Portal: https://rajeshatdev.vercel.app/projects/ifet-maintenance-management
+- Machine Learning & Data Analysis Projects: https://rajeshatdev.vercel.app/projects/machine-learning-projects
+
+## Verified Profiles
+- LinkedIn: https://www.linkedin.com/in/rajeshatdev/
+- GitHub: https://github.com/rajeshs-dev
