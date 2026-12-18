@@ -13,7 +13,7 @@ export default function HomePage() {
   useSEO({
     title: 'Rajesh S | AI/ML Engineer | Official Portfolio',
     description:
-      'Official portfolio of Rajesh S, an AI/ML Engineer and AI-powered software developer at IFET College of Engineering. Explore his experience, technical skills, software projects and work in artificial intelligence and automation.',
+      'Rajesh S is an AI/ML Engineer, AI-powered full-stack developer and B.E. Electronics and Communication Engineering student at IFET College of Engineering.',
     path: '/',
   });
 
